@@ -1,0 +1,11 @@
+name: PassosAuth
+version: 1.0.0
+main: com.passos.auth.PassosAuthPlugin
+description: Sistema de autenticação para Minecraft
+commands:
+  login:
+    description: Autentica sua conta.
+    usage: /login <senha>
+  register:
+    description: Registra uma nova conta.
+    usage: /register <senha> <senha>
